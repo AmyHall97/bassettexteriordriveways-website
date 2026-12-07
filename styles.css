@@ -1,0 +1,168 @@
+/* ==========================================================
+   Bassett Exterior Services — Driveway Price Guide funnel
+   Shared styles for Page 1 (index.html) and Page 2 (price-guide.html)
+   Brand colours sampled from the supplied logo:
+     --navy   #1A04A0  logo wordmark (primary: headings, dark sections)
+     --blue   #0049AF  logo mountain (secondary: icons, supporting bars)
+     --accent #0B5FD6  brightened logo blue — BUTTONS & BADGES ONLY
+   ========================================================== */
+
+:root {
+  --navy: #1a04a0;
+  --navy-deep: #0e0560;
+  --blue: #0049af;
+  --accent: #0b5fd6;
+  --accent-hover: #0a50b5;
+  --ink: #14142b;
+  --muted: #4a4a68;
+  --line: #e3e5f0;
+  --soft: #f3f5fb;
+  --white: #ffffff;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(14, 5, 96, 0.12);
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font); font-weight: 400; color: var(--ink); line-height: 1.55; background: var(--white); }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { line-height: 1.15; margin: 0 0 0.5em; font-weight: 700; color: var(--navy); }
+p { margin: 0 0 1em; }
+strong { font-weight: 700; }
+.container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+[id] { scroll-margin-top: 84px; }
+
+/* ---------- Buttons (accent colour lives here) ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 12px 24px; border-radius: 999px; border: 0;
+  background: var(--accent); color: var(--white); font: inherit; font-weight: 700;
+  text-decoration: none; cursor: pointer; text-align: center;
+  box-shadow: 0 6px 18px rgba(11, 95, 214, 0.35);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+.btn:focus-visible { outline: 3px solid #9cc2ff; outline-offset: 3px; }
+.btn--sm { min-height: 44px; padding: 10px 18px; font-size: 0.95rem; }
+.btn--block { width: 100%; }
+
+/* ---------- Nav: logo + one CTA only ---------- */
+.nav { position: sticky; top: 0; z-index: 50; background: var(--white); border-bottom: 1px solid var(--line); }
+.nav__inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 68px; }
+.nav__logo { width: 104px; height: auto; }
+@media (min-width: 768px) { .nav__logo { width: 124px; } .nav__inner { min-height: 76px; } }
+
+/* ---------- Trust badges ---------- */
+.badges { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.badge {
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px;
+  background: rgba(255, 255, 255, 0.96); color: var(--navy); font-weight: 700; font-size: 0.86rem; line-height: 1.25;
+  border: 1px solid rgba(11, 95, 214, 0.25);
+}
+.badge svg { flex: 0 0 26px; width: 26px; height: 26px; }
+.badge small { display: block; font-weight: 400; color: var(--muted); font-size: 0.72rem; }
+@media (min-width: 1000px) { .badge { font-size: 0.92rem; } }
+
+/* ---------- Page 1 hero (two columns, image background + dark overlay) ---------- */
+.hero {
+  position: relative; color: var(--white);
+  background: url("./hero.webp") center / cover no-repeat, var(--navy-deep);
+  padding: 32px 0 40px;
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(120deg, rgba(14, 5, 96, 0.9) 0%, rgba(10, 12, 40, 0.82) 55%, rgba(10, 12, 40, 0.7) 100%);
+}
+.hero > .container { position: relative; }
+.hero__grid { display: grid; gap: 28px; align-items: start; }
+.hero h1 { color: var(--white); font-size: clamp(1.9rem, 6.4vw, 3rem); letter-spacing: -0.01em; }
+.hero__sub { font-size: 1.08rem; color: #e4e7ff; max-width: 34em; }
+.eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #b9c8ff; margin-bottom: 10px; }
+.hero__ticks { list-style: none; padding: 0; margin: 0 0 4px; display: grid; gap: 6px; }
+.hero__ticks li { display: flex; gap: 8px; align-items: flex-start; color: #eef0ff; }
+.hero__ticks svg { flex: 0 0 20px; margin-top: 3px; }
+.form-card { background: var(--white); color: var(--ink); border-radius: var(--radius); box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35); padding: 18px 14px 8px; }
+.form-card h2 { font-size: 1.3rem; text-align: center; margin-bottom: 4px; }
+.form-card__note { text-align: center; color: var(--muted); font-size: 0.9rem; margin-bottom: 8px; }
+@media (min-width: 960px) {
+  .hero { padding: 64px 0 72px; }
+  .hero__grid { grid-template-columns: 1.05fr 0.95fr; gap: 48px; }
+  .form-card { padding: 24px 22px 12px; }
+}
+
+/* ---------- Generic sections ---------- */
+.section { padding: 56px 0; }
+.section--soft { background: var(--soft); }
+.section--navy { background: var(--navy); color: var(--white); }
+.section--navy h2, .section--navy h3 { color: var(--white); }
+.section__head { text-align: center; max-width: 720px; margin: 0 auto 32px; }
+.section__head h2 { font-size: clamp(1.6rem, 4.6vw, 2.3rem); }
+.section__head p { color: var(--muted); font-size: 1.05rem; }
+.section--navy .section__head p { color: #d6dbff; }
+.center { text-align: center; }
+
+.steps { display: grid; gap: 16px; counter-reset: step; }
+.step { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.step__num { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--soft); color: var(--blue); font-weight: 700; margin-bottom: 10px; }
+.step h3 { font-size: 1.15rem; }
+.step p { color: var(--muted); margin: 0; }
+
+.reasons { display: grid; gap: 16px; }
+.reason { display: flex; gap: 14px; align-items: flex-start; background: var(--white); border-radius: var(--radius); padding: 20px; border: 1px solid var(--line); }
+.reason svg { flex: 0 0 34px; width: 34px; height: 34px; }
+.reason h3 { font-size: 1.08rem; margin-bottom: 4px; }
+.reason p { margin: 0; color: var(--muted); }
+@media (min-width: 768px) {
+  .steps { grid-template-columns: repeat(3, 1fr); }
+  .reasons { grid-template-columns: 1fr 1fr; }
+}
+
+.cta-band { text-align: center; }
+.cta-band p { color: #d6dbff; max-width: 36em; margin: 0 auto 22px; }
+
+/* ---------- Page 2 header ---------- */
+.pg-head { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%); color: var(--white); padding: 40px 0 44px; text-align: center; }
+.pg-head h1 { color: var(--white); font-size: clamp(1.8rem, 6vw, 2.8rem); }
+.pg-head p { color: #dfe3ff; max-width: 40em; margin: 0 auto; font-size: 1.05rem; }
+.pg-head .badges { max-width: 880px; margin: 24px auto 0; text-align: left; }
+@media (min-width: 860px) { .pg-head .badges { grid-template-columns: repeat(4, 1fr); } }
+
+/* ---------- Page 2 guide-price cards ---------- */
+.tiers { display: grid; gap: 18px; }
+.tier { position: relative; display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 20px 20px; box-shadow: var(--shadow); }
+.tier--popular { border: 2px solid var(--accent); }
+.tier__flag { position: absolute; top: -13px; left: 20px; background: var(--accent); color: var(--white); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 4px 12px; border-radius: 999px; }
+.tier__icon { width: 46px; height: 46px; margin-bottom: 10px; }
+.tier h3 { font-size: 1.25rem; margin-bottom: 2px; }
+.tier__size { color: var(--blue); font-weight: 700; font-size: 0.92rem; margin-bottom: 8px; }
+.tier__desc { color: var(--muted); font-size: 0.96rem; }
+.tier__price { font-size: 1.55rem; font-weight: 700; color: var(--navy); margin: 4px 0 2px; }
+.tier__price-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.tier__stat { font-size: 0.88rem; color: var(--ink); background: var(--soft); border-radius: 8px; padding: 8px 10px; margin: 10px 0; }
+.tier__reassure { display: flex; gap: 8px; font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
+.tier__reassure svg { flex: 0 0 18px; margin-top: 3px; }
+.tier .btn { margin-top: auto; }
+@media (min-width: 700px) { .tiers { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .tiers { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
+.tiers-note { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 22px; }
+
+.options { display: grid; gap: 16px; }
+.option { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.option h3 { font-size: 1.08rem; margin-bottom: 4px; }
+.option p { margin: 0; color: var(--muted); }
+@media (min-width: 768px) { .options { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---------- Page 2 calendar (always visible) ---------- */
+.calendar-card { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 12px; max-width: 900px; margin: 0 auto; min-height: 640px; }
+.calendar-points { list-style: none; padding: 0; margin: 0 auto 26px; display: grid; gap: 8px; max-width: 640px; }
+.calendar-points li { display: flex; gap: 10px; align-items: flex-start; color: #e7eaff; }
+.calendar-points svg { flex: 0 0 20px; margin-top: 3px; }
+@media (min-width: 768px) { .calendar-card { padding: 20px; } }
+
+/* ---------- Footer (plain text, no links, no coverage area) ---------- */
+.footer { background: var(--soft); border-top: 1px solid var(--line); padding: 32px 0; text-align: center; color: var(--muted); font-size: 0.92rem; }
+.footer__logo { width: 120px; margin: 0 auto 12px; }
+.footer__name { font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.footer p { margin: 0 0 4px; }

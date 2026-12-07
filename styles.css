@@ -166,3 +166,18 @@ strong { font-weight: 700; }
 .footer__logo { width: 120px; margin: 0 auto 12px; }
 .footer__name { font-weight: 700; color: var(--navy); margin-bottom: 4px; }
 .footer p { margin: 0 0 4px; }
+
+/* Mobile only: headline → form → sub-heading → ticks → badges
+   (.hero__copy is flattened with display:contents so its children
+   can be re-ordered around #form inside .hero__grid) */
+@media (max-width: 959px) {
+  .hero__grid { display: flex; flex-direction: column; gap: 0; }
+  .hero__copy { display: contents; }
+  .hero .eyebrow { order: 0; align-self: flex-start; }
+  .hero h1 { order: 1; }
+  #form { order: 2; width: 100%; margin: 4px 0 24px; }
+  .hero__sub { order: 3; }
+  .hero__ticks { order: 4; }
+  .hero .badges { order: 5; }
+  #form .form-card { width: 100%; box-sizing: border-box; background: #fff; }
+}

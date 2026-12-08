@@ -127,7 +127,7 @@ strong { font-weight: 700; }
 .pg-head h1 { color: var(--white); font-size: clamp(1.8rem, 6vw, 2.8rem); }
 .pg-head p { color: #dfe3ff; max-width: 40em; margin: 0 auto; font-size: 1.05rem; }
 .pg-head .badges { max-width: 880px; margin: 24px auto 0; text-align: left; }
-@media (min-width: 860px) { .pg-head .badges { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 860px) { .pg-head .badges { grid-template-columns: repeat(2, 260px); justify-content: center; } }
 
 /* ---------- Page 2 guide-price cards ---------- */
 .tiers { display: grid; gap: 18px; }

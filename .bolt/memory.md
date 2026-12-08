@@ -2,23 +2,29 @@
 
 ## Product intent & audience
 
-- Project includes a top-level `hero.webp` used as a hero image; audience/purpose not yet established.
+- Static multi-page marketing site (HTML pages, e.g. `index.html`, `price-guide.html`) for a driveway/patio installation business (UK, GBP pricing).
+- Services: driveways in Gravel, Tarmac, Concrete, Block Paving across three size tiers (Compact ~30m²/1 car, Standard ~30–50m²/2 cars, Large ~50–100m²/3–4 cars), plus Patio (£180–£220 per m²). "Bespoke" offering has been removed.
+- Audience: local homeowners; trust signals include review summary ("Highly rated by local homeowners") — no third-party platform scores.
 
 ## Brand personality & voice
 
-- No inferred brand context yet.
+- Practical, trustworthy local-trades tone; uses tier names (Compact/Standard/Large) with plain-English size descriptions ("1 car", "2 cars", "3–4 cars").
 
 ## Visual design & UX direction
 
-- Previous `hero.webp` was a paving-pattern background; the user intends a house image as its replacement — suggests imagery direction may be shifting (possible home/property-related theme), unconfirmed.
+- Price-guide uses size-card layout; each card lists 4 material price rows; "Most popular" badge appears only on Standard.
+- Top-level `hero.webp` used as hero image; user intended replacing it with a house image (may still be pending).
+- Edits should preserve existing design/layout and card structure; new price rows styled to match card design.
 
 ## Decisions, constraints & rationale
 
-- Asset replacements must be surgical: user expects same filename, same location, no other changes.
-- Attachment pipeline limitation observed: uploaded/attached files may not arrive as usable files in the project; re-requesting the attachment was required.
+- All Checkatrade references removed site-wide (bullets, ratings, £1,000 guarantee, meta descriptions); replaced with neutral "by local homeowners" wording.
+- No percentage-based customer-share placeholders; prices are concrete GBP ranges per material/size.
+- Edits are text/content-level only — keep design and layout intact.
+- Asset replacements must be surgical: same filename, same location, no other changes.
+- Attachment pipeline limitation observed: uploaded files may not arrive as usable project files; re-request may be needed.
 
 ## Open questions & assumptions
 
-- Unresolved: user still needs to reattach `hero.webp`; replacement not yet applied.
-- Assumption: only the top-level `hero.webp` should change; no other files touched.
-- Product domain and hero image's intended role (decorative background vs. focal photo) unconfirmed.
+- Unresolved: `hero.webp` replacement with a house image may still be pending.
+- Product domain is now clearly driveway/patio services; hero's role (decorative background vs focal photo) unconfirmed.

@@ -13,7 +13,7 @@
 ## Visual design & UX direction
 
 - Price-guide uses size-card layout; each card lists 4 material price rows; "Most popular" badge appears only on Standard.
-- Top-level `hero.webp` used as hero image; user intended replacing it with a house image (may still be pending).
+- Top-level `hero.webp` is the hero background; it has been replaced with a provided house image (same filename/location, used as hero background).
 - Edits should preserve existing design/layout and card structure; new price rows styled to match card design.
 
 ## Decisions, constraints & rationale
@@ -22,9 +22,9 @@
 - No percentage-based customer-share placeholders; prices are concrete GBP ranges per material/size.
 - Edits are text/content-level only — keep design and layout intact.
 - Asset replacements must be surgical: same filename, same location, no other changes.
-- Attachment pipeline limitation observed: uploaded files may not arrive as usable project files; re-request may be needed.
+- Attachment pipeline limitation observed: uploaded files may not arrive as usable project files; downloading via terminal (`node` fetch to local file) worked as a workaround for hero image delivery.
 
 ## Open questions & assumptions
 
-- Unresolved: `hero.webp` replacement with a house image may still be pending.
-- Product domain is now clearly driveway/patio services; hero's role (decorative background vs focal photo) unconfirmed.
+- Hero's role (decorative background vs focal photo) unconfirmed; currently functioning as hero background with the new house image.
+- No new open questions this turn; hero replacement is resolved.

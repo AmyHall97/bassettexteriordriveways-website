@@ -13,18 +13,19 @@
 ## Visual design & UX direction
 
 - Price-guide uses size-card layout; each card lists 4 material price rows; "Most popular" badge appears only on Standard.
-- Top-level `hero.webp` is the hero background; it has been replaced with a provided house image (same filename/location, used as hero background).
+- Price-guide page head badges (`.pg-head .badges`) use a CSS grid: desktop (≥860px) is two centered 260px columns; edits to this area are expected to be precise and single-purpose.
+- Top-level `hero.webp` is the hero background; it has been replaced with a provided house image (same filename/location).
 - Edits should preserve existing design/layout and card structure; new price rows styled to match card design.
 
 ## Decisions, constraints & rationale
 
 - All Checkatrade references removed site-wide (bullets, ratings, £1,000 guarantee, meta descriptions); replaced with neutral "by local homeowners" wording.
 - No percentage-based customer-share placeholders; prices are concrete GBP ranges per material/size.
-- Edits are text/content-level only — keep design and layout intact.
+- Edits are text/content-level only by default — keep design and layout intact; surgical CSS tweaks are made only when explicitly requested.
 - Asset replacements must be surgical: same filename, same location, no other changes.
 - Attachment pipeline limitation observed: uploaded files may not arrive as usable project files; downloading via terminal (`node` fetch to local file) worked as a workaround for hero image delivery.
 
 ## Open questions & assumptions
 
 - Hero's role (decorative background vs focal photo) unconfirmed; currently functioning as hero background with the new house image.
-- No new open questions this turn; hero replacement is resolved.
+- Rationale for the two-column 260px badge layout unconfirmed; treat as user-driven styling choice.

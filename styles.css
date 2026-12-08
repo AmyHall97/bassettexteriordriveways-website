@@ -139,8 +139,11 @@ strong { font-weight: 700; }
 .tier__size { color: var(--blue); font-weight: 700; font-size: 0.92rem; margin-bottom: 8px; }
 .tier__desc { color: var(--muted); font-size: 0.96rem; }
 .tier__price { font-size: 1.55rem; font-weight: 700; color: var(--navy); margin: 4px 0 2px; }
+.tier__prices { margin: 4px 0 10px; border-top: 1px solid var(--line); }
+.tier__material { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 0.86rem; }
+.tier__material dt { color: var(--muted); }
+.tier__material dd { margin: 0; color: var(--navy); font-weight: 700; text-align: right; white-space: nowrap; }
 .tier__price-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
-.tier__stat { font-size: 0.88rem; color: var(--ink); background: var(--soft); border-radius: 8px; padding: 8px 10px; margin: 10px 0; }
 .tier__reassure { display: flex; gap: 8px; font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
 .tier__reassure svg { flex: 0 0 18px; margin-top: 3px; }
 .tier .btn { margin-top: auto; }

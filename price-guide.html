@@ -29,10 +29,6 @@
         <p>Find the size that's closest to yours to see a realistic guide price. Every driveway is different, so your final price is always confirmed in a free, no-obligation quote.</p>
 
         <ul class="badges" aria-label="Why homeowners trust us">
-          <!-- VERIFIED: Checkatrade profile shows 9.67/10 (Dec 2026). Re-check score before launch. -->
-          <li class="badge"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#0b5fd6"/><path d="M13 5.8l2.1 4.4 4.8.6-3.5 3.3.9 4.8L13 16.6l-4.3 2.3.9-4.8-3.5-3.3 4.8-.6z" fill="#fff"/></svg><span>Rated 9.67/10<small>on Checkatrade</small></span></li>
-          <!-- VERIFIED: Checkatrade profile lists the £1,000 guarantee (T&Cs apply). -->
-          <li class="badge"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2l9 3.5v6.6c0 5.6-3.8 10-9 11.9-5.2-1.9-9-6.3-9-11.9V5.5z" fill="#0b5fd6"/><path d="M8.6 13.2l3 3 5.8-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>£1,000 Guarantee<small>via Checkatrade, T&amp;Cs apply</small></span></li>
           <li class="badge"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="2.5" width="18" height="21" rx="3" fill="#0b5fd6"/><path d="M8.5 9h9M8.5 13h9M8.5 17h5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span>Free, No-Obligation Quotes</span></li>
           <li class="badge"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#0b5fd6"/><path d="M8.5 15c1.1 1.6 2.6 2.4 4.5 2.4s3.4-.8 4.5-2.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="9.5" cy="10" r="1.4" fill="#fff"/><circle cx="16.5" cy="10" r="1.4" fill="#fff"/></svg><span>No Pressure, No Hard Sell</span></li>
         </ul>
@@ -53,13 +49,15 @@
           <article class="tier" data-tier="Compact">
             <svg class="tier__icon" viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="12" fill="#eef2ff"/><rect x="15" y="17" width="16" height="10" rx="3" fill="#0049af"/><circle cx="18.5" cy="28" r="2.4" fill="#1a04a0"/><circle cx="27.5" cy="28" r="2.4" fill="#1a04a0"/></svg>
             <h3>Compact</h3>
-            <p class="tier__size">1 car · roughly up to 30m²</p>
+            <p class="tier__size">1 car · roughly 30m²</p>
             <p class="tier__desc">A smaller front driveway or a single parking space beside the house.</p>
             <span class="tier__price-label">Guide price</span>
-            <!-- PLACEHOLDER: GUIDE PRICE — Compact -->
-            <p class="tier__price">£X,XXX – £X,XXX</p>
-            <!-- PLACEHOLDER: SALES STAT — Compact -->
-            <p class="tier__stat">X% of our customers choose this size</p>
+            <dl class="tier__prices" aria-label="Compact driveway guide prices">
+              <div class="tier__material"><dt>Gravel</dt><dd>£1,200–£1,800</dd></div>
+              <div class="tier__material"><dt>Tarmac</dt><dd>£1,800–£2,500</dd></div>
+              <div class="tier__material"><dt>Concrete</dt><dd>£1,900–£2,800</dd></div>
+              <div class="tier__material"><dt>Block Paving</dt><dd>£2,000–£3,500</dd></div>
+            </dl>
             <p class="tier__reassure"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path d="M4 9.4l3 3 7-7.2" fill="none" stroke="#0b5fd6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Small job, same care: a tidy, respectful team on every driveway.</p>
             <a class="btn btn--block" href="#calendar" data-tier-cta>Book My Call</a>
           </article>
@@ -71,10 +69,12 @@
             <p class="tier__size">2 cars · roughly 30–50m²</p>
             <p class="tier__desc">A typical family front driveway with room for two cars side by side.</p>
             <span class="tier__price-label">Guide price</span>
-            <!-- PLACEHOLDER: GUIDE PRICE — Standard -->
-            <p class="tier__price">£X,XXX – £X,XXX</p>
-            <!-- PLACEHOLDER: SALES STAT — Standard -->
-            <p class="tier__stat">Most popular: X% of our customers choose this size</p>
+            <dl class="tier__prices" aria-label="Standard driveway guide prices">
+              <div class="tier__material"><dt>Gravel</dt><dd>£2,000–£3,500</dd></div>
+              <div class="tier__material"><dt>Tarmac</dt><dd>£2,500–£4,000</dd></div>
+              <div class="tier__material"><dt>Concrete</dt><dd>£3,000–£4,500</dd></div>
+              <div class="tier__material"><dt>Block Paving</dt><dd>£3,800–£6,000</dd></div>
+            </dl>
             <p class="tier__reassure"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path d="M4 9.4l3 3 7-7.2" fill="none" stroke="#0b5fd6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Clear communication from your first quote right through to completion.</p>
             <a class="btn btn--block" href="#calendar" data-tier-cta>Book My Call</a>
           </article>
@@ -85,24 +85,24 @@
             <p class="tier__size">3–4 cars · roughly 50–100m²</p>
             <p class="tier__desc">A wide or long driveway, often with a path or edging around the front of the house.</p>
             <span class="tier__price-label">Guide price</span>
-            <!-- PLACEHOLDER: GUIDE PRICE — Large -->
-            <p class="tier__price">£X,XXX – £X,XXX</p>
-            <!-- PLACEHOLDER: SALES STAT — Large -->
-            <p class="tier__stat">X% of our customers choose this size</p>
+            <dl class="tier__prices" aria-label="Large driveway guide prices">
+              <div class="tier__material"><dt>Gravel</dt><dd>£3,000–£5,000</dd></div>
+              <div class="tier__material"><dt>Tarmac</dt><dd>£3,800–£6,000</dd></div>
+              <div class="tier__material"><dt>Concrete</dt><dd>£4,000–£6,500</dd></div>
+              <div class="tier__material"><dt>Block Paving</dt><dd>£5,000–£9,000</dd></div>
+            </dl>
             <p class="tier__reassure"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path d="M4 9.4l3 3 7-7.2" fill="none" stroke="#0b5fd6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>We can tie in patios, paths and fencing so the whole frontage matches.</p>
             <a class="btn btn--block" href="#calendar" data-tier-cta>Book My Call</a>
           </article>
 
-          <article class="tier" data-tier="Bespoke">
+          <article class="tier" data-tier="Patio">
             <svg class="tier__icon" viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="12" fill="#eef2ff"/><path d="M8 33l9-14 5 7 4-5 12 12z" fill="#0049af"/><circle cx="33" cy="14" r="3.5" fill="#1a04a0"/></svg>
-            <h3>Bespoke</h3>
-            <p class="tier__size">100m²+ or a complex layout</p>
-            <p class="tier__desc">Turning areas, slopes, steps, curves or a full front-garden redesign.</p>
+            <h3>Patio</h3>
+            <p class="tier__size">Priced per m²</p>
+            <p class="tier__desc">A new patio to create a practical, welcoming outdoor space.</p>
             <span class="tier__price-label">Guide price</span>
-            <p class="tier__price">Priced at your free quote</p>
-            <!-- PLACEHOLDER: SALES STAT — Bespoke -->
-            <p class="tier__stat">X% of our customers need a bespoke design</p>
-            <p class="tier__reassure"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path d="M4 9.4l3 3 7-7.2" fill="none" stroke="#0b5fd6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>No pressure: we'll talk it through first, then quote properly.</p>
+            <p class="tier__price">£180–£220 per m²</p>
+            <p class="tier__reassure"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path d="M4 9.4l3 3 7-7.2" fill="none" stroke="#0b5fd6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>We'll help you choose the right finish and layout for your garden.</p>
             <a class="btn btn--block" href="#calendar" data-tier-cta>Book My Call</a>
           </article>
 
@@ -116,7 +116,7 @@
       <div class="container">
         <div class="section__head">
           <h2>What affects your price</h2>
-          <p>Every quote is bespoke. These are the things we'll talk through on your call.</p>
+          <p>Every quote is tailored. These are the things we'll talk through on your call.</p>
         </div>
         <!-- VERIFY: driveway finishes Bassett offers (block paving confirmed by reviews) -->
         <div class="options">
@@ -157,7 +157,7 @@
         <div class="reasons">
           <div class="reason">
             <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#eef2ff"/><path d="M17 8.5l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L17 21.8l-5.3 2.8 1.1-5.8-4.3-4.1 5.9-.8z" fill="#0049af"/></svg>
-            <div><h3>Highly rated on Checkatrade</h3><p>A 9.67/10 score from local homeowners, with reviews covering driveways, patios and fencing.</p></div>
+            <div><h3>Highly rated by local homeowners</h3><p>Reviews from local homeowners cover driveways, patios and fencing.</p></div>
           </div>
           <div class="reason">
             <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#eef2ff"/><circle cx="13" cy="14" r="3.2" fill="#0049af"/><circle cx="21.5" cy="14" r="3.2" fill="#0049af"/><path d="M7.5 25c.8-3.6 3-5.4 5.5-5.4s4.7 1.8 5.5 5.4M15.5 25c.8-3.6 3.3-5.4 6-5.4s4.7 1.8 5.3 5.4" fill="none" stroke="#0049af" stroke-width="2"/></svg>

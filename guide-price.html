@@ -8,6 +8,12 @@
   <!-- Redirect: /guide-price → /price-guide (keeps any query string) -->
   <meta http-equiv="refresh" content="0; url=/price-guide" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5CMNM3J8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <script>
     window.location.replace('/price-guide' + window.location.search + window.location.hash);
   </script>

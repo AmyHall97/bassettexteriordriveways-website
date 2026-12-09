@@ -2,8 +2,9 @@
 
 ## Product intent & audience
 
-- Static multi-page marketing site (HTML pages, e.g. `index.html`, `price-guide.html`) for a driveway/patio installation business (UK, GBP pricing).
+- Static multi-page marketing site (HTML pages) for a driveway/patio installation business (UK, GBP pricing).
 - Services: driveways in Gravel, Tarmac, Concrete, Block Paving across three size tiers (Compact ~30m²/1 car, Standard ~30–50m²/2 cars, Large ~50–100m²/3–4 cars), plus Patio (£180–£220 per m²). "Bespoke" offering has been removed.
+- Site includes four HTML pages, including redirect and 404 pages alongside the main content pages.
 - Audience: local homeowners; trust signals include review summary ("Highly rated by local homeowners") — no third-party platform scores.
 
 ## Brand personality & voice
@@ -23,9 +24,11 @@
 - No percentage-based customer-share placeholders; prices are concrete GBP ranges per material/size.
 - Edits are text/content-level only by default — keep design and layout intact; surgical CSS tweaks are made only when explicitly requested.
 - Asset replacements must be surgical: same filename, same location, no other changes.
+- Site-wide analytics: GTM embed (container GTM-5CMNM3J8, with gtag/dataLayer init) added to the `<head>` of all four HTML pages; production build verified after the change.
 - Attachment pipeline limitation observed: uploaded files may not arrive as usable project files; downloading via terminal (`node` fetch to local file) worked as a workaround for hero image delivery.
 
 ## Open questions & assumptions
 
 - Hero's role (decorative background vs focal photo) unconfirmed; currently functioning as hero background with the new house image.
 - Rationale for the two-column 260px badge layout unconfirmed; treat as user-driven styling choice.
+- Whether additional GTM config/triggers will be supplied later (only the base js + dataLayer init was embedded) is unknown.

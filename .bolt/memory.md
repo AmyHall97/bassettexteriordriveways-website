@@ -24,11 +24,11 @@
 - No percentage-based customer-share placeholders; prices are concrete GBP ranges per material/size.
 - Edits are text/content-level only by default — keep design and layout intact; surgical CSS tweaks are made only when explicitly requested.
 - Asset replacements must be surgical: same filename, same location, no other changes.
-- Site-wide analytics: GTM embed (container GTM-5CMNM3J8, with gtag/dataLayer init) added to the `<head>` of all four HTML pages; production build verified after the change.
+- Site-wide analytics: Google tag (GTM snippet) present in `<head>` of all four HTML pages, exactly one tag per page. Container was migrated from GTM-5CMNM3J8 to GTM-TVJH92T3 (async gtm.js script + gtag/dataLayer init, no `gtag('config')` line), production build verified after the change.
 - Attachment pipeline limitation observed: uploaded files may not arrive as usable project files; downloading via terminal (`node` fetch to local file) worked as a workaround for hero image delivery.
 
 ## Open questions & assumptions
 
 - Hero's role (decorative background vs focal photo) unconfirmed; currently functioning as hero background with the new house image.
 - Rationale for the two-column 260px badge layout unconfirmed; treat as user-driven styling choice.
-- Whether additional GTM config/triggers will be supplied later (only the base js + dataLayer init was embedded) is unknown.
+- Whether additional GTM config/triggers will be supplied later (only the async script + dataLayer init were embedded) is unknown.
